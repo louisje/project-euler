@@ -17,6 +17,10 @@
 | # | 題目 | 答案 |
 |---|------|------|
 | 001 | [Multiples of 3 or 5](./001.%20Multiples%20of%203%20or%205/) | 233168 |
+| 002 | [Even Fibonacci Numbers](./002.%20Even%20Fibonacci%20Numbers/) | 4613732 |
+| 003 | [Largest Prime Factor](./003.%20Largest%20Prime%20Factor/) | 6857 |
+| 004 | [Largest Palindrome Product](./004.%20Largest%20Palindrome%20Product/) | 906609 |
+| 005 | [Smallest Multiple](./005.%20Smallest%20Multiple/) | 232792560 |
 
 ## 執行方式
 
